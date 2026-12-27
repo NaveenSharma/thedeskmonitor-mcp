@@ -10,7 +10,7 @@ A remote **Model Context Protocol (MCP) server** for [TheDeskMonitor](https://th
 
 ## What It Does
 
-TheDeskMonitor's MCP server exposes 24 tools across six functional categories, allowing AI assistants to:
+TheDeskMonitor's MCP server exposes 104 tools across multiple functional categories, allowing AI assistants to:
 
 - Check who is currently clocked in and their attendance status
 - Summarise team hours, workload, and productivity metrics
@@ -28,7 +28,7 @@ TheDeskMonitor's MCP server exposes 24 tools across six functional categories, a
 | **MCP Server URL** | `https://api.thedeskmonitor.com/api/mcp/v1/` |
 | **Transport** | Streamable HTTP (MCP protocol version 2025-11-25) |
 | **Auth** | OAuth 2.1 / PKCE — RFC 9728 + RFC 8414 compliant |
-| **Tool count** | 24 tools |
+| **Tool count** | 104 tools |
 | **Demo mode** | Public key `dm_demo_public_v1` — read-only, no account required |
 
 ### OAuth discovery endpoints
